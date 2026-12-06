@@ -156,6 +156,13 @@ const COLORS = [
 
 ---
 
+## ✨ More Tools by Joel
+
+> **Looking to turn any web quote or article into a viral Reel/TikTok?**  
+> Check out **[TiltMark](https://github.com/JoelBastoneLopez/tiltmark)** — a free, open-source Chrome extension that transforms any highlighted text into a cinematic **3D camera zoom + depth-of-field blur + kinetic marker sweep** ready for `9:16` exports.
+
+---
+
 ## 📄 License
 
 This project is open-source under the [MIT License](LICENSE).
